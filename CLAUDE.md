@@ -1,0 +1,4 @@
+- Regla #1: Antes de escribir código, modificar archivos o proponer soluciones, SIEMPRE debes leer el archivo SPEC.md.
+- Regla #2: Ciñete estrictamente al stack tecnológico y a la estructura de carpetas definida en el SPEC.
+- Regla #3: Avanzaremos fase por fase según el 'Plan de desarrollo'. No pases a la siguiente fase sin mi aprobación explícita.
+- Regla #4: Cada vez que terminemos un paso, actualiza el SPEC.md marcando una [x] en el checklist de la fase correspondiente.
